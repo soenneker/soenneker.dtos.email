@@ -48,6 +48,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Dtos.Email.Attachment" Version="11.0.92" />
         <PackageReference Include="Soenneker.Enums.Email.Format" Version="11.0.149" />
-        <PackageReference Include="Soenneker.Enums.Email.Priority" Version="11.0.148" />
+        <PackageReference Include="Soenneker.Enums.Email.Priority" Version="11.0.151" />
     </ItemGroup>
 </Project>
